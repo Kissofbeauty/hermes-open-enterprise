@@ -1,5 +1,5 @@
 # Daily log collection + backups. No network, no Docker socket.
-FROM alpine:3.22.6@sha256:5291449c3df73caf6ed85e649dec1b9e818b39a5d8c871e97afc13e9cd5e8fa8
+FROM alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 
 RUN apk add --no-cache bash coreutils findutils jq tar gzip age tzdata
 
